@@ -1,5 +1,5 @@
 ## 사용 기술 👨‍🔧
-[iOS]()  
+[iOS](https://github.com/leejohy-0223/airbnb/wiki/iOS-%EC%82%AC%EC%9A%A9-%EA%B8%B0%EC%88%A0)  
 
 [Beck-End]()
 
