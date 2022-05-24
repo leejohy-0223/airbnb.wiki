@@ -11,6 +11,6 @@
 ### Beck-End
 - [API 설계 항목](https://github.com/leejohy-0223/airbnb/wiki/%5BBE%5D-API-%EC%84%A4%EA%B3%84-List)
 
-- [고민 사항](https://github.com/leejohy-0223/airbnb/wiki/%5BShine%5D-%EA%B5%AC%ED%98%84-%EA%B3%A0%EB%AF%BC-%EC%82%AC%ED%95%AD)
+- [고민 사항](https://github.com/leejohy-0223/airbnb/wiki/%5BBE%5D-%EA%B5%AC%ED%98%84-%EA%B3%A0%EB%AF%BC-%EC%82%AC%ED%95%AD)
 
 ## 프로젝트를 마치며.. 🙇‍♂️
