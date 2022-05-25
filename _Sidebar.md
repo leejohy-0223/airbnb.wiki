@@ -6,7 +6,7 @@
 ## 고민 및 해결 🤔
 
 ### iOS
-- [Some]()
+- [Custom Annotation Callout](https://github.com/leejohy-0223/airbnb/wiki/Custom-AnnoationView-Call-out-%EC%84%A4%EC%A0%95)
 
 ### Beck-End
 - [API 설계 항목](https://github.com/leejohy-0223/airbnb/wiki/%5BBE%5D-API-%EC%84%A4%EA%B3%84-List)
