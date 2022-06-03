@@ -1,6 +1,6 @@
 ### 1. 숙소 정보 
 ---
-**가격정보 API**
+- [x] **가격정보 API**
 - description : 가격 그래프를 그리기 위한 가격대 별 숙소 개수를 반환합니다.
 - HTTP Method : ``GET``
 - 요청 API : ``/api/houses/price``
@@ -9,16 +9,16 @@
 
 <br>
 
-**숙소 리스트 검색 API**
+- [x] **숙소 리스트 검색 API**
 - description : 입력된 조건에 해당하는 숙소 리스트를 반환합니다. 
 - HTTP Method : ``GET``
 - 요청 API : ``/api/houses``
 - request : Search Condition
 - response : House 별 상세 정보 리스트
 
-<br>
+<br>    
 
-**숙소 상세 정보 리스트 API**
+- [x] **숙소 상세 정보 리스트 API**
 - description : 숙소 id를 받아 상세 정보를 반환합니다.
 - HTTP Method : ``GET``
 - 요청 API : ``/api/houses/{id}``
@@ -56,7 +56,7 @@
 
 <br>
 
-**예약 요금 계산 API**
+- [x] **예약 요금 계산 API**
 - description : 기간에 따른 요금을 계산합니다.
 - HTTP Method : ``GET``
 - 요청 API : ``/api/users/reservation``
