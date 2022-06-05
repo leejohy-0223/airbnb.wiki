@@ -29,28 +29,28 @@
 
 ### 2. 사용자(User)
 ---
-**위시 리스트 조회 API**
+- [x] **위시 리스트 조회 API**
 - description : 사용자의 위시 리스트에 있는 숙소를 조회합니다.
 - HTTP Method : ``GET``
-- 요청 API : ``/api/users/wish``
-- request : void
+- 요청 API : ``/api/wish``
+- request : 사용자 id
 - response : ok
 
 <br>
 
-**위시 리스트 추가 API**
+- [x] **위시 리스트 추가 API**
 - description : 사용자의 위시 리스트에 숙소를 추가합니다.
 - HTTP Method : ``POST``
-- 요청 API : ``/api/users/wish``
+- 요청 API : ``/api/wish``
 - request : 숙소 id
 - response : ok
 
 <br>
 
-**위시 리스트 삭제 API**
+- [x] **위시 리스트 삭제 API**
 - description : 사용자의 위시 리스트에 있는 숙소를 삭제합니다.
 - HTTP Method : ``DELETE``
-- 요청 API : ``/api/users/wish/{id}``
+- 요청 API : ``/api/wish/``
 - request : 숙소 id
 - response : ok
 
